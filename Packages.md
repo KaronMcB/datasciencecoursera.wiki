@@ -1,3 +1,6 @@
+<https://support.rstudio.com/hc/en-us/articles/201057987-Quick-list-of-useful-R-packages>
+updated 20 March 2015, accessed 08 April 2015.
+
 ##Packages installed
 
 + None so far
