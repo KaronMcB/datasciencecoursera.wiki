@@ -2,4 +2,4 @@ PER stands for Physics Education Research. PER is carried out in research groups
 
 One of the challenges of PER is to develop trust in inferential methods in a discipline more inclined towards mechanistic questions. In particular, the physics community of practice is suspicious of the p-value and bewildered by the lack of reproducible experiments. Interestingly, other disciplines are now putting p-values under the microscope and finding them wanting. The Journal of Psychology has even gone as far as to ban papers using p-values. The resultant shift towards Bayesian analysis will be welcomed by physicists but requires PER to move away from social science tools like SPSS and towards S or R and bespoke programming.
 
-More about reproducible experiments to follow.
+More about the reproducible experiment problem and why Scotland is the place to find the answer will follow.
