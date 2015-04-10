@@ -3,7 +3,7 @@ updated 20 March 2015, accessed 08 April 2015.
 
 ##Packages installed
 
-+ None so far
++ swirl <http://swirlstats.com> "The swirl R package makes it fun and easy to learn R programming and data science."
 
 ##Packages to install
 
