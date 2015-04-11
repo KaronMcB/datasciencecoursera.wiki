@@ -4,7 +4,8 @@ updated 20 March 2015, accessed 08 April 2015.
 In R, create a character vector containing the names of the packages.
 
 `pkgs <- c("shiny","pvrank")
-  install.packages(pkgs)`
+  
+install.packages(pkgs)`
 
 ##Packages installed
 
