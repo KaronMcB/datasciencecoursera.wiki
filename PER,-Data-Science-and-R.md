@@ -5,3 +5,4 @@ One of the challenges of PER is to develop trust in inferential methods in a dis
 More about the reproducible experiment problem and why Scotland is the place to find the answer will follow.
 
 [Amusing (and very long) list of excuses for p-values](https://gist.github.com/KaronMcB/141f31769454d43c4b39)
+
