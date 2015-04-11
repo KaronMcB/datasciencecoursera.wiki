@@ -1,6 +1,11 @@
 <https://support.rstudio.com/hc/en-us/articles/201057987-Quick-list-of-useful-R-packages>
 updated 20 March 2015, accessed 08 April 2015.
 
+In R, create a character vector containing the names of the packages.
+
+`pkgs <- c("shiny","pvrank")
+  install.packages(pkgs)`
+
 ##Packages installed
 
 + **swirl** <http://swirlstats.com> "The swirl R package makes it fun and easy to learn R programming and data science."
@@ -16,7 +21,7 @@ updated 20 March 2015, accessed 08 April 2015.
 
 ##Packages to install 
 
-+ **"ggplot"**
++ **"ggplot"** won't install in current version of R for some reason
 
 ##Packages under consideration
 
