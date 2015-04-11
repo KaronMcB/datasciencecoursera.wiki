@@ -5,9 +5,11 @@ updated 20 March 2015, accessed 08 April 2015.
 
 + swirl <http://swirlstats.com> "The swirl R package makes it fun and easy to learn R programming and data science."
 
-##Packages to install
-
 + **KernSmooth** Functions for kernel smoothing (and density estimation) corresponding to the book: Wand, M.P. and Jones, M.C. (1995) "Kernel Smoothing" <http://en.wikipedia.org/wiki/Kernel_smoother>
+
+##Packages to install 
+
++ **"XLConnect","foreign","dplyr","tidyr","stringr","lubridate","ggplot","shiny","pvrank"**
 
 ##Packages under consideration
 
