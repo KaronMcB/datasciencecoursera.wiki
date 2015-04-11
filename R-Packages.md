@@ -21,10 +21,11 @@ then install packages using
 + **lubridate**
 + **shiny**
 + **pvrank**
++ **ggplot2**
 
 ##Packages to install 
 
-+ **"ggplot"** won't install in current version of R for some reason
++ **"ggplot"** won't install in current version of R. This shows the importance of paying attention. ggplot2 installed ok.
 
 ##Packages under consideration
 
